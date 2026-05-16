@@ -1,0 +1,2 @@
+Gallery server starting on http://localhost:8085
+2026/05/16 18:43:31 listen tcp :8085: bind: address already in use

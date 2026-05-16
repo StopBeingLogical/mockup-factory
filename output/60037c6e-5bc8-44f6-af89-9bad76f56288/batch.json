@@ -1,0 +1,161 @@
+{
+  "id": "60037c6e-5bc8-44f6-af89-9bad76f56288",
+  "prompt": "Gishur Ny Modern CUA Refined",
+  "count": 6,
+  "validation_criteria": [
+    "Must use Tokyo Night colors, must have a top menu bar"
+  ],
+  "created_at": "2026-05-16T18:33:18.262132-04:00",
+  "results": [
+    {
+      "id": "a59f0c4f-ee6e-49c0-891d-820a65a6cd78",
+      "generator_model": "Mock-A",
+      "svg": "\u003csvg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\n  \u003crect width=\"400\" height=\"200\" fill=\"#1e2030\" rx=\"4\" /\u003e\n  \u003crect width=\"400\" height=\"24\" fill=\"#3b4261\" rx=\"4\" /\u003e\n  \u003ctext x=\"10\" y=\"17\" fill=\"#89ddff\" font-family=\"monospace\" font-size=\"12\"\u003eFile  Edit  View  Tools\u003c/text\u003e\n  \u003ctext x=\"390\" y=\"17\" fill=\"#89ddff\" font-family=\"monospace\" font-size=\"12\" text-anchor=\"end\"\u003eGishur Ny\u003c/text\u003e\n  \n  \u003crect x=\"20\" y=\"40\" width=\"360\" height=\"120\" fill=\"#212736\" stroke=\"#89ddff\" stroke-width=\"1\" /\u003e\n  \u003crect x=\"20\" y=\"40\" width=\"360\" height=\"20\" fill=\"#89ddff\" /\u003e\n  \u003ctext x=\"30\" y=\"54\" fill=\"#1e2030\" font-family=\"monospace\" font-size=\"10\" font-weight=\"bold\"\u003eMock Candidate: A\u003c/text\u003e\n  \n  \u003ctext x=\"30\" y=\"80\" fill=\"#c0caf5\" font-family=\"monospace\" font-size=\"10\"\u003ePrompt: Gishur Ny Modern CUA Refined\u003c/text\u003e\n  \u003ctext x=\"30\" y=\"100\" fill=\"#769ff0\" font-family=\"monospace\" font-size=\"10\"\u003e\u003e Initializing agentic workflow...\u003c/text\u003e\n  \n  \u003crect y=\"180\" width=\"400\" height=\"20\" fill=\"#3b4261\" rx=\"2\" /\u003e\n  \u003ctext x=\"10\" y=\"194\" fill=\"#89ddff\" font-family=\"monospace\" font-size=\"10\"\u003eF1 Help | Ln 1, Col 1 | UTF-8\u003c/text\u003e\n\u003c/svg\u003e",
+      "design_notes": "This is a mock mockup for testing purposes.",
+      "styles_considered": [
+        "Mock",
+        "Modern CUA",
+        "Tokyo Night"
+      ],
+      "validation_status": "Approved",
+      "justification_analysis": "[Mock-C]: The mockup looks great (this is a mock validation).\n[Mock-B]: The mockup looks great (this is a mock validation).\n",
+      "validators": [
+        {
+          "model": "Mock-C",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        },
+        {
+          "model": "Mock-B",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        }
+      ]
+    },
+    {
+      "id": "382f873b-6fd5-464e-a3e0-e5de5917b849",
+      "generator_model": "Mock-B",
+      "svg": "\u003csvg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\n  \u003crect width=\"400\" height=\"200\" fill=\"#1e2030\" rx=\"4\" /\u003e\n  \u003crect width=\"400\" height=\"24\" fill=\"#3b4261\" rx=\"4\" /\u003e\n  \u003ctext x=\"10\" y=\"17\" fill=\"#89ddff\" font-family=\"monospace\" font-size=\"12\"\u003eFile  Edit  View  Tools\u003c/text\u003e\n  \u003ctext x=\"390\" y=\"17\" fill=\"#89ddff\" font-family=\"monospace\" font-size=\"12\" text-anchor=\"end\"\u003eGishur Ny\u003c/text\u003e\n  \n  \u003crect x=\"20\" y=\"40\" width=\"360\" height=\"120\" fill=\"#212736\" stroke=\"#89ddff\" stroke-width=\"1\" /\u003e\n  \u003crect x=\"20\" y=\"40\" width=\"360\" height=\"20\" fill=\"#89ddff\" /\u003e\n  \u003ctext x=\"30\" y=\"54\" fill=\"#1e2030\" font-family=\"monospace\" font-size=\"10\" font-weight=\"bold\"\u003eMock Candidate: B\u003c/text\u003e\n  \n  \u003ctext x=\"30\" y=\"80\" fill=\"#c0caf5\" font-family=\"monospace\" font-size=\"10\"\u003ePrompt: Gishur Ny Modern CUA Refined\u003c/text\u003e\n  \u003ctext x=\"30\" y=\"100\" fill=\"#769ff0\" font-family=\"monospace\" font-size=\"10\"\u003e\u003e Initializing agentic workflow...\u003c/text\u003e\n  \n  \u003crect y=\"180\" width=\"400\" height=\"20\" fill=\"#3b4261\" rx=\"2\" /\u003e\n  \u003ctext x=\"10\" y=\"194\" fill=\"#89ddff\" font-family=\"monospace\" font-size=\"10\"\u003eF1 Help | Ln 1, Col 1 | UTF-8\u003c/text\u003e\n\u003c/svg\u003e",
+      "design_notes": "This is a mock mockup for testing purposes.",
+      "styles_considered": [
+        "Mock",
+        "Modern CUA",
+        "Tokyo Night"
+      ],
+      "validation_status": "Approved",
+      "justification_analysis": "[Mock-C]: The mockup looks great (this is a mock validation).\n[Mock-A]: The mockup looks great (this is a mock validation).\n",
+      "validators": [
+        {
+          "model": "Mock-C",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        },
+        {
+          "model": "Mock-A",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        }
+      ]
+    },
+    {
+      "id": "ee4c24f8-66d2-41cb-ac8b-f442b73c44e3",
+      "generator_model": "Mock-C",
+      "svg": "\u003csvg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\n  \u003crect width=\"400\" height=\"200\" fill=\"#1e2030\" rx=\"4\" /\u003e\n  \u003crect width=\"400\" height=\"24\" fill=\"#3b4261\" rx=\"4\" /\u003e\n  \u003ctext x=\"10\" y=\"17\" fill=\"#89ddff\" font-family=\"monospace\" font-size=\"12\"\u003eFile  Edit  View  Tools\u003c/text\u003e\n  \u003ctext x=\"390\" y=\"17\" fill=\"#89ddff\" font-family=\"monospace\" font-size=\"12\" text-anchor=\"end\"\u003eGishur Ny\u003c/text\u003e\n  \n  \u003crect x=\"20\" y=\"40\" width=\"360\" height=\"120\" fill=\"#212736\" stroke=\"#89ddff\" stroke-width=\"1\" /\u003e\n  \u003crect x=\"20\" y=\"40\" width=\"360\" height=\"20\" fill=\"#89ddff\" /\u003e\n  \u003ctext x=\"30\" y=\"54\" fill=\"#1e2030\" font-family=\"monospace\" font-size=\"10\" font-weight=\"bold\"\u003eMock Candidate: C\u003c/text\u003e\n  \n  \u003ctext x=\"30\" y=\"80\" fill=\"#c0caf5\" font-family=\"monospace\" font-size=\"10\"\u003ePrompt: Gishur Ny Modern CUA Refined\u003c/text\u003e\n  \u003ctext x=\"30\" y=\"100\" fill=\"#769ff0\" font-family=\"monospace\" font-size=\"10\"\u003e\u003e Initializing agentic workflow...\u003c/text\u003e\n  \n  \u003crect y=\"180\" width=\"400\" height=\"20\" fill=\"#3b4261\" rx=\"2\" /\u003e\n  \u003ctext x=\"10\" y=\"194\" fill=\"#89ddff\" font-family=\"monospace\" font-size=\"10\"\u003eF1 Help | Ln 1, Col 1 | UTF-8\u003c/text\u003e\n\u003c/svg\u003e",
+      "design_notes": "This is a mock mockup for testing purposes.",
+      "styles_considered": [
+        "Mock",
+        "Modern CUA",
+        "Tokyo Night"
+      ],
+      "validation_status": "Approved",
+      "justification_analysis": "[Mock-B]: The mockup looks great (this is a mock validation).\n[Mock-A]: The mockup looks great (this is a mock validation).\n",
+      "validators": [
+        {
+          "model": "Mock-B",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        },
+        {
+          "model": "Mock-A",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        }
+      ]
+    },
+    {
+      "id": "bc8ae8d6-c883-4040-9459-ac47e3cb215e",
+      "generator_model": "Mock-A",
+      "svg": "\u003csvg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\n  \u003crect width=\"400\" height=\"200\" fill=\"#1e2030\" rx=\"4\" /\u003e\n  \u003crect width=\"400\" height=\"24\" fill=\"#3b4261\" rx=\"4\" /\u003e\n  \u003ctext x=\"10\" y=\"17\" fill=\"#89ddff\" font-family=\"monospace\" font-size=\"12\"\u003eFile  Edit  View  Tools\u003c/text\u003e\n  \u003ctext x=\"390\" y=\"17\" fill=\"#89ddff\" font-family=\"monospace\" font-size=\"12\" text-anchor=\"end\"\u003eGishur Ny\u003c/text\u003e\n  \n  \u003crect x=\"20\" y=\"40\" width=\"360\" height=\"120\" fill=\"#212736\" stroke=\"#89ddff\" stroke-width=\"1\" /\u003e\n  \u003crect x=\"20\" y=\"40\" width=\"360\" height=\"20\" fill=\"#89ddff\" /\u003e\n  \u003ctext x=\"30\" y=\"54\" fill=\"#1e2030\" font-family=\"monospace\" font-size=\"10\" font-weight=\"bold\"\u003eMock Candidate: A\u003c/text\u003e\n  \n  \u003ctext x=\"30\" y=\"80\" fill=\"#c0caf5\" font-family=\"monospace\" font-size=\"10\"\u003ePrompt: Gishur Ny Modern CUA Refined\u003c/text\u003e\n  \u003ctext x=\"30\" y=\"100\" fill=\"#769ff0\" font-family=\"monospace\" font-size=\"10\"\u003e\u003e Initializing agentic workflow...\u003c/text\u003e\n  \n  \u003crect y=\"180\" width=\"400\" height=\"20\" fill=\"#3b4261\" rx=\"2\" /\u003e\n  \u003ctext x=\"10\" y=\"194\" fill=\"#89ddff\" font-family=\"monospace\" font-size=\"10\"\u003eF1 Help | Ln 1, Col 1 | UTF-8\u003c/text\u003e\n\u003c/svg\u003e",
+      "design_notes": "This is a mock mockup for testing purposes.",
+      "styles_considered": [
+        "Mock",
+        "Modern CUA",
+        "Tokyo Night"
+      ],
+      "validation_status": "Approved",
+      "justification_analysis": "[Mock-C]: The mockup looks great (this is a mock validation).\n[Mock-B]: The mockup looks great (this is a mock validation).\n",
+      "validators": [
+        {
+          "model": "Mock-C",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        },
+        {
+          "model": "Mock-B",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        }
+      ]
+    },
+    {
+      "id": "d7b7e0b9-2ec9-48be-b9e8-ea621608d5dd",
+      "generator_model": "Mock-B",
+      "svg": "\u003csvg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\n  \u003crect width=\"400\" height=\"200\" fill=\"#1e2030\" rx=\"4\" /\u003e\n  \u003crect width=\"400\" height=\"24\" fill=\"#3b4261\" rx=\"4\" /\u003e\n  \u003ctext x=\"10\" y=\"17\" fill=\"#89ddff\" font-family=\"monospace\" font-size=\"12\"\u003eFile  Edit  View  Tools\u003c/text\u003e\n  \u003ctext x=\"390\" y=\"17\" fill=\"#89ddff\" font-family=\"monospace\" font-size=\"12\" text-anchor=\"end\"\u003eGishur Ny\u003c/text\u003e\n  \n  \u003crect x=\"20\" y=\"40\" width=\"360\" height=\"120\" fill=\"#212736\" stroke=\"#89ddff\" stroke-width=\"1\" /\u003e\n  \u003crect x=\"20\" y=\"40\" width=\"360\" height=\"20\" fill=\"#89ddff\" /\u003e\n  \u003ctext x=\"30\" y=\"54\" fill=\"#1e2030\" font-family=\"monospace\" font-size=\"10\" font-weight=\"bold\"\u003eMock Candidate: B\u003c/text\u003e\n  \n  \u003ctext x=\"30\" y=\"80\" fill=\"#c0caf5\" font-family=\"monospace\" font-size=\"10\"\u003ePrompt: Gishur Ny Modern CUA Refined\u003c/text\u003e\n  \u003ctext x=\"30\" y=\"100\" fill=\"#769ff0\" font-family=\"monospace\" font-size=\"10\"\u003e\u003e Initializing agentic workflow...\u003c/text\u003e\n  \n  \u003crect y=\"180\" width=\"400\" height=\"20\" fill=\"#3b4261\" rx=\"2\" /\u003e\n  \u003ctext x=\"10\" y=\"194\" fill=\"#89ddff\" font-family=\"monospace\" font-size=\"10\"\u003eF1 Help | Ln 1, Col 1 | UTF-8\u003c/text\u003e\n\u003c/svg\u003e",
+      "design_notes": "This is a mock mockup for testing purposes.",
+      "styles_considered": [
+        "Mock",
+        "Modern CUA",
+        "Tokyo Night"
+      ],
+      "validation_status": "Approved",
+      "justification_analysis": "[Mock-C]: The mockup looks great (this is a mock validation).\n[Mock-A]: The mockup looks great (this is a mock validation).\n",
+      "validators": [
+        {
+          "model": "Mock-C",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        },
+        {
+          "model": "Mock-A",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        }
+      ]
+    },
+    {
+      "id": "8ec23fc6-989e-41a9-b4ba-b39952d5d85e",
+      "generator_model": "Mock-C",
+      "svg": "\u003csvg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\n  \u003crect width=\"400\" height=\"200\" fill=\"#1e2030\" rx=\"4\" /\u003e\n  \u003crect width=\"400\" height=\"24\" fill=\"#3b4261\" rx=\"4\" /\u003e\n  \u003ctext x=\"10\" y=\"17\" fill=\"#89ddff\" font-family=\"monospace\" font-size=\"12\"\u003eFile  Edit  View  Tools\u003c/text\u003e\n  \u003ctext x=\"390\" y=\"17\" fill=\"#89ddff\" font-family=\"monospace\" font-size=\"12\" text-anchor=\"end\"\u003eGishur Ny\u003c/text\u003e\n  \n  \u003crect x=\"20\" y=\"40\" width=\"360\" height=\"120\" fill=\"#212736\" stroke=\"#89ddff\" stroke-width=\"1\" /\u003e\n  \u003crect x=\"20\" y=\"40\" width=\"360\" height=\"20\" fill=\"#89ddff\" /\u003e\n  \u003ctext x=\"30\" y=\"54\" fill=\"#1e2030\" font-family=\"monospace\" font-size=\"10\" font-weight=\"bold\"\u003eMock Candidate: C\u003c/text\u003e\n  \n  \u003ctext x=\"30\" y=\"80\" fill=\"#c0caf5\" font-family=\"monospace\" font-size=\"10\"\u003ePrompt: Gishur Ny Modern CUA Refined\u003c/text\u003e\n  \u003ctext x=\"30\" y=\"100\" fill=\"#769ff0\" font-family=\"monospace\" font-size=\"10\"\u003e\u003e Initializing agentic workflow...\u003c/text\u003e\n  \n  \u003crect y=\"180\" width=\"400\" height=\"20\" fill=\"#3b4261\" rx=\"2\" /\u003e\n  \u003ctext x=\"10\" y=\"194\" fill=\"#89ddff\" font-family=\"monospace\" font-size=\"10\"\u003eF1 Help | Ln 1, Col 1 | UTF-8\u003c/text\u003e\n\u003c/svg\u003e",
+      "design_notes": "This is a mock mockup for testing purposes.",
+      "styles_considered": [
+        "Mock",
+        "Modern CUA",
+        "Tokyo Night"
+      ],
+      "validation_status": "Approved",
+      "justification_analysis": "[Mock-B]: The mockup looks great (this is a mock validation).\n[Mock-A]: The mockup looks great (this is a mock validation).\n",
+      "validators": [
+        {
+          "model": "Mock-B",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        },
+        {
+          "model": "Mock-A",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        }
+      ]
+    }
+  ]
+}

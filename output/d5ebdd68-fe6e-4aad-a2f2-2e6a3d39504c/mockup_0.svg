@@ -1,0 +1,5 @@
+<svg width="400" height="200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="200" fill="#1e2030" />
+  <text x="20" y="50" fill="#89ddff" font-family="sans-serif">Mock by A</text>
+  <text x="20" y="100" fill="#c0caf5" font-family="sans-serif">Prompt: A Modern CUA file explorer</text>
+</svg>

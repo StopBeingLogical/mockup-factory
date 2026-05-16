@@ -1,0 +1,83 @@
+{
+  "id": "d5ebdd68-fe6e-4aad-a2f2-2e6a3d39504c",
+  "prompt": "A Modern CUA file explorer",
+  "count": 3,
+  "validation_criteria": [
+    "Must use Tokyo Night colors, must have a top menu bar"
+  ],
+  "created_at": "2026-05-16T18:18:51.153817-04:00",
+  "results": [
+    {
+      "id": "eb2de0cb-c5e8-4df8-8726-7bcfbce21be8",
+      "generator_model": "Mock-A",
+      "svg": "\u003csvg width=\"400\" height=\"200\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\n  \u003crect width=\"400\" height=\"200\" fill=\"#1e2030\" /\u003e\n  \u003ctext x=\"20\" y=\"50\" fill=\"#89ddff\" font-family=\"sans-serif\"\u003eMock by A\u003c/text\u003e\n  \u003ctext x=\"20\" y=\"100\" fill=\"#c0caf5\" font-family=\"sans-serif\"\u003ePrompt: A Modern CUA file explorer\u003c/text\u003e\n\u003c/svg\u003e",
+      "design_notes": "This is a mock mockup for testing purposes.",
+      "styles_considered": [
+        "Mock",
+        "Minimalist"
+      ],
+      "validation_status": "Approved",
+      "justification_analysis": "[Mock-C]: The mockup looks great (this is a mock validation).\n[Mock-B]: The mockup looks great (this is a mock validation).\n",
+      "validators": [
+        {
+          "model": "Mock-C",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        },
+        {
+          "model": "Mock-B",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        }
+      ]
+    },
+    {
+      "id": "b7238c58-cea9-4a98-b051-e3ab5879d562",
+      "generator_model": "Mock-B",
+      "svg": "\u003csvg width=\"400\" height=\"200\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\n  \u003crect width=\"400\" height=\"200\" fill=\"#1e2030\" /\u003e\n  \u003ctext x=\"20\" y=\"50\" fill=\"#89ddff\" font-family=\"sans-serif\"\u003eMock by B\u003c/text\u003e\n  \u003ctext x=\"20\" y=\"100\" fill=\"#c0caf5\" font-family=\"sans-serif\"\u003ePrompt: A Modern CUA file explorer\u003c/text\u003e\n\u003c/svg\u003e",
+      "design_notes": "This is a mock mockup for testing purposes.",
+      "styles_considered": [
+        "Mock",
+        "Minimalist"
+      ],
+      "validation_status": "Approved",
+      "justification_analysis": "[Mock-C]: The mockup looks great (this is a mock validation).\n[Mock-A]: The mockup looks great (this is a mock validation).\n",
+      "validators": [
+        {
+          "model": "Mock-C",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        },
+        {
+          "model": "Mock-A",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        }
+      ]
+    },
+    {
+      "id": "32ff941d-019a-4d91-b9dc-32d90fcaa35c",
+      "generator_model": "Mock-C",
+      "svg": "\u003csvg width=\"400\" height=\"200\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\n  \u003crect width=\"400\" height=\"200\" fill=\"#1e2030\" /\u003e\n  \u003ctext x=\"20\" y=\"50\" fill=\"#89ddff\" font-family=\"sans-serif\"\u003eMock by C\u003c/text\u003e\n  \u003ctext x=\"20\" y=\"100\" fill=\"#c0caf5\" font-family=\"sans-serif\"\u003ePrompt: A Modern CUA file explorer\u003c/text\u003e\n\u003c/svg\u003e",
+      "design_notes": "This is a mock mockup for testing purposes.",
+      "styles_considered": [
+        "Mock",
+        "Minimalist"
+      ],
+      "validation_status": "Approved",
+      "justification_analysis": "[Mock-B]: The mockup looks great (this is a mock validation).\n[Mock-A]: The mockup looks great (this is a mock validation).\n",
+      "validators": [
+        {
+          "model": "Mock-B",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        },
+        {
+          "model": "Mock-A",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        }
+      ]
+    }
+  ]
+}

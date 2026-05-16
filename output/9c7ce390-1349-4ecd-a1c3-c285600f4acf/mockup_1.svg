@@ -1,0 +1,16 @@
+<svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="200" fill="#1e2030" rx="4" />
+  <rect width="400" height="24" fill="#3b4261" rx="4" />
+  <text x="10" y="17" fill="#89ddff" font-family="monospace" font-size="12">File  Edit  View  Tools</text>
+  <text x="390" y="17" fill="#89ddff" font-family="monospace" font-size="12" text-anchor="end">Gishur Ny</text>
+  
+  <rect x="20" y="40" width="360" height="120" fill="#212736" stroke="#89ddff" stroke-width="1" />
+  <rect x="20" y="40" width="360" height="20" fill="#89ddff" />
+  <text x="30" y="54" fill="#1e2030" font-family="monospace" font-size="10" font-weight="bold">Mock Candidate: B</text>
+  
+  <text x="30" y="80" fill="#c0caf5" font-family="monospace" font-size="10">Prompt: Final Gishur Ny CUA Design</text>
+  <text x="30" y="100" fill="#769ff0" font-family="monospace" font-size="10">> Initializing agentic workflow...</text>
+  
+  <rect y="180" width="400" height="20" fill="#3b4261" rx="2" />
+  <text x="10" y="194" fill="#89ddff" font-family="monospace" font-size="10">F1 Help | Ln 1, Col 1 | UTF-8</text>
+</svg>

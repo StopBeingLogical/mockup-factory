@@ -1,0 +1,63 @@
+{
+  "id": "d078f13e-5b8e-4ded-9a67-a8b30761e5e7",
+  "prompt": "Final Mock Test",
+  "count": 2,
+  "validation_criteria": [
+    "Test"
+  ],
+  "created_at": "2026-05-16T19:08:40.983812-04:00",
+  "results": [
+    {
+      "id": "23a0a478-c697-4de9-9c27-4f826b9b4b2a",
+      "generator_model": "Mock-A",
+      "svg": "\u003csvg viewBox=\"0 0 1600 900\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\n  \u003crect width=\"1600\" height=\"900\" fill=\"#1e2030\" rx=\"8\" /\u003e\n  \n  \u003c!-- Överkant (Top Action Bar) --\u003e\n  \u003crect width=\"1600\" height=\"40\" fill=\"#3b4261\" rx=\"4\" /\u003e\n  \u003ctext x=\"20\" y=\"26\" fill=\"#89ddff\" font-family=\"'Cascadia Code NF', monospace\" font-size=\"16\"\u003eFile  Edit  View  Tools  Search  Help\u003c/text\u003e\n  \u003ctext x=\"1580\" y=\"26\" fill=\"#89ddff\" font-family=\"'Cascadia Code NF', monospace\" font-size=\"16\" text-anchor=\"end\"\u003eGishur Ny Design Studio\u003c/text\u003e\n  \n  \u003c!-- Main Workspace --\u003e\n  \u003crect x=\"100\" y=\"100\" width=\"1400\" height=\"700\" fill=\"#212736\" stroke=\"#89ddff\" stroke-width=\"2\" rx=\"4\" /\u003e\n  \n  \u003c!-- Window Title --\u003e\n  \u003crect x=\"100\" y=\"100\" width=\"1400\" height=\"40\" fill=\"#89ddff\" rx=\"2\" /\u003e\n  \u003ctext x=\"120\" y=\"126\" fill=\"#1e2030\" font-family=\"'Cascadia Code NF', monospace\" font-size=\"16\" font-weight=\"bold\"\u003eCandidate [A]: Final Mock Test\u003c/text\u003e\n  \n  \u003c!-- Code Content --\u003e\n  \u003ctext x=\"130\" y=\"180\" fill=\"#c0caf5\" font-family=\"'Cascadia Code NF', monospace\" font-size=\"16\"\u003e01 // Agentic Mockup Generation Loop\u003c/text\u003e\n  \u003ctext x=\"130\" y=\"210\" fill=\"#c0caf5\" font-family=\"'Cascadia Code NF', monospace\" font-size=\"16\"\u003e02 func Generate() {\u003c/text\u003e\n  \u003ctext x=\"130\" y=\"240\" fill=\"#769ff0\" font-family=\"'Cascadia Code NF', monospace\" font-size=\"16\"\u003e03     prompt := \"Final Mock Test\"\u003c/text\u003e\n  \u003ctext x=\"130\" y=\"270\" fill=\"#c0caf5\" font-family=\"'Cascadia Code NF', monospace\" font-size=\"16\"\u003e04     fmt.Println(\"Vibe coding in progress...\")\u003c/text\u003e\n  \u003ctext x=\"130\" y=\"300\" fill=\"#c0caf5\" font-family=\"'Cascadia Code NF', monospace\" font-size=\"16\"\u003e05 }\u003c/text\u003e\n  \n  \u003c!-- Bas (Bottom Status Bar) --\u003e\n  \u003crect y=\"860\" width=\"1600\" height=\"40\" fill=\"#3b4261\" rx=\"4\" /\u003e\n  \u003ctext x=\"20\" y=\"886\" fill=\"#89ddff\" font-family=\"'Cascadia Code NF', monospace\" font-size=\"16\"\u003eF1 Help | Ln 1, Col 1 | UTF-8 | 16:9 1600x900\u003c/text\u003e\n\u003c/svg\u003e",
+      "design_notes": "Modern CUA layout with 16:9 ratio and Cascadia Code NF typography.",
+      "styles_considered": [
+        "Modern CUA",
+        "16:9",
+        "Cascadia Code NF",
+        "Tokyo Night"
+      ],
+      "validation_status": "Approved",
+      "justification_analysis": "[Mock-C]: The mockup looks great (this is a mock validation).\n[Mock-B]: The mockup looks great (this is a mock validation).\n",
+      "validators": [
+        {
+          "model": "Mock-C",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        },
+        {
+          "model": "Mock-B",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        }
+      ]
+    },
+    {
+      "id": "31fefa2f-3db9-46d0-b549-0b1e568276ec",
+      "generator_model": "Mock-B",
+      "svg": "\u003csvg viewBox=\"0 0 1600 900\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\n  \u003crect width=\"1600\" height=\"900\" fill=\"#1e2030\" rx=\"8\" /\u003e\n  \n  \u003c!-- Överkant (Top Action Bar) --\u003e\n  \u003crect width=\"1600\" height=\"40\" fill=\"#3b4261\" rx=\"4\" /\u003e\n  \u003ctext x=\"20\" y=\"26\" fill=\"#89ddff\" font-family=\"'Cascadia Code NF', monospace\" font-size=\"16\"\u003eFile  Edit  View  Tools  Search  Help\u003c/text\u003e\n  \u003ctext x=\"1580\" y=\"26\" fill=\"#89ddff\" font-family=\"'Cascadia Code NF', monospace\" font-size=\"16\" text-anchor=\"end\"\u003eGishur Ny Design Studio\u003c/text\u003e\n  \n  \u003c!-- Main Workspace --\u003e\n  \u003crect x=\"100\" y=\"100\" width=\"1400\" height=\"700\" fill=\"#212736\" stroke=\"#89ddff\" stroke-width=\"2\" rx=\"4\" /\u003e\n  \n  \u003c!-- Window Title --\u003e\n  \u003crect x=\"100\" y=\"100\" width=\"1400\" height=\"40\" fill=\"#89ddff\" rx=\"2\" /\u003e\n  \u003ctext x=\"120\" y=\"126\" fill=\"#1e2030\" font-family=\"'Cascadia Code NF', monospace\" font-size=\"16\" font-weight=\"bold\"\u003eCandidate [B]: Final Mock Test\u003c/text\u003e\n  \n  \u003c!-- Code Content --\u003e\n  \u003ctext x=\"130\" y=\"180\" fill=\"#c0caf5\" font-family=\"'Cascadia Code NF', monospace\" font-size=\"16\"\u003e01 // Agentic Mockup Generation Loop\u003c/text\u003e\n  \u003ctext x=\"130\" y=\"210\" fill=\"#c0caf5\" font-family=\"'Cascadia Code NF', monospace\" font-size=\"16\"\u003e02 func Generate() {\u003c/text\u003e\n  \u003ctext x=\"130\" y=\"240\" fill=\"#769ff0\" font-family=\"'Cascadia Code NF', monospace\" font-size=\"16\"\u003e03     prompt := \"Final Mock Test\"\u003c/text\u003e\n  \u003ctext x=\"130\" y=\"270\" fill=\"#c0caf5\" font-family=\"'Cascadia Code NF', monospace\" font-size=\"16\"\u003e04     fmt.Println(\"Vibe coding in progress...\")\u003c/text\u003e\n  \u003ctext x=\"130\" y=\"300\" fill=\"#c0caf5\" font-family=\"'Cascadia Code NF', monospace\" font-size=\"16\"\u003e05 }\u003c/text\u003e\n  \n  \u003c!-- Bas (Bottom Status Bar) --\u003e\n  \u003crect y=\"860\" width=\"1600\" height=\"40\" fill=\"#3b4261\" rx=\"4\" /\u003e\n  \u003ctext x=\"20\" y=\"886\" fill=\"#89ddff\" font-family=\"'Cascadia Code NF', monospace\" font-size=\"16\"\u003eF1 Help | Ln 1, Col 1 | UTF-8 | 16:9 1600x900\u003c/text\u003e\n\u003c/svg\u003e",
+      "design_notes": "Modern CUA layout with 16:9 ratio and Cascadia Code NF typography.",
+      "styles_considered": [
+        "Modern CUA",
+        "16:9",
+        "Cascadia Code NF",
+        "Tokyo Night"
+      ],
+      "validation_status": "Approved",
+      "justification_analysis": "[Mock-C]: The mockup looks great (this is a mock validation).\n[Mock-A]: The mockup looks great (this is a mock validation).\n",
+      "validators": [
+        {
+          "model": "Mock-C",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        },
+        {
+          "model": "Mock-A",
+          "status": "PASS",
+          "feedback": "The mockup looks great (this is a mock validation)."
+        }
+      ]
+    }
+  ]
+}
